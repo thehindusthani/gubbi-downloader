@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features - Gubbi Downloader - Advanced Manager & Secure Browser</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="Explore the powerful features of Gubbi Downloader for Android. Multi-threaded download engine, built-in private browser, smart organizer, and connection settings.">
+  <meta name="keywords" content="video downloader, download manager, file downloader, browser downloader, android downloader, download organizer, offline file manager">
+  <meta name="author" content="thehindusthani">
+  
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thehindusthani.github.io/gubbi-downloader/features">
+  <meta property="og:title" content="Gubbi Downloader Features - File Management & Incognito Browser">
+  <meta property="og:description" content="Discover advanced utilities: smart download queue, background tasks, auto-resume helper, and dynamic storage organizers in Gubbi Downloader.">
+  <meta property="og:image" content="https://thehindusthani.github.io/gubbi-downloader/favicon.svg">
+
+  <!-- Favicon & PWA -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./favicon.svg">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#FF6B00">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="./" class="logo" id="header-logo" aria-label="Gubbi Downloader Home">
+        <svg class="logo-icon" viewBox="0 0 512 512" width="32" height="32">
+          <path d="M 256 120 C 340 120, 412 180, 412 256 C 412 320, 360 360, 310 390 L 280 340 C 320 320, 352 290, 352 256 C 352 200, 310 170, 256 170 Z" fill="#FF6B00" />
+          <path d="M 256 120 C 172 120, 100 180, 100 256 C 100 310, 130 350, 170 380 L 190 330 C 160 310, 150 285, 150 256 C 150 200, 190 170, 256 170 Z" fill="#FF6B00" opacity="0.85" />
+          <path d="M 226 210 L 286 210 L 286 320 L 340 320 L 256 410 L 172 320 L 226 320 Z" fill="#2563EB" />
+          <circle cx="280" cy="185" r="10" fill="#FFFFFF" />
+        </svg>
+        <span>Gubbi</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="./" class="nav-link">Home</a></li>
+          <li><a href="./features" class="nav-link">Features</a></li>
+          <li><a href="./screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="./faq" class="nav-link">FAQ</a></li>
+          <li><a href="./contact" class="nav-link">Contact</a></li>
+          <li><a href="./support" class="nav-link">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme" type="button">
+          <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+          </svg>
+          <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+          </svg>
+        </button>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" type="button">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <a href="./#download" class="btn btn-primary">Install Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subpage Hero -->
+  <section class="subpage-hero">
+    <div class="container">
+      <span class="section-tag">Feature Index</span>
+      <h1>Built for Speed, Tuned for Privacy</h1>
+      <p class="section-desc" style="max-width: 600px; margin: 0 auto;">Discover the utilities that make Gubbi Downloader a high-performance choice for Android power users.</p>
+    </div>
+  </section>
+
+  <!-- Detailed Feature Sections -->
+  <section class="section">
+    <div class="container" style="display:flex; flex-direction:column; gap: var(--space-24);">
+      
+      <!-- Feature 1: Fast Engine -->
+      <div class="showcase-row">
+        <div class="showcase-content">
+          <div class="feature-badge">High Performance</div>
+          <h3>Multi-Threaded Speed Engine</h3>
+          <p>Get your files faster. Our download core splits inbound connections into separate chunks, bypassing server restrictions and capturing your full network capacity.</p>
+          <ul class="showcase-list">
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Support for large archives, docs, and media packages</span>
+              </div>
+            </li>
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Smart scheduling controls to fetch files at night</span>
+              </div>
+            </li>
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Automatic failure retries when networks flicker</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="showcase-graphic">
+          <div style="padding: 20px; background-color: #0b0f19; border-radius: 12px; font-family: monospace; font-size: 0.8rem;">
+            <div style="color: #22c55e; margin-bottom: 8px;">&gt; Thread 1: Active [==================&gt;] 100% (Completed)</div>
+            <div style="color: #22c55e; margin-bottom: 8px;">&gt; Thread 2: Active [==============&gt;    ] 75% (Downloading)</div>
+            <div style="color: #FF8F3D; margin-bottom: 8px;">&gt; Thread 3: Active [==========&gt;        ] 50% (Downloading)</div>
+            <div style="color: #2563EB; margin-bottom: 8px;">&gt; Thread 4: Active [=====&gt;             ] 25% (Buffering)</div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 8px; margin-top: 12px; display:flex; justify-content:space-between;">
+              <span style="color:var(--text-muted);">Multiplexing Active:</span>
+              <span style="color:var(--primary); font-weight:700;">Combined speed: 4.8 MB/s</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 2: Browser -->
+      <div class="showcase-row reverse">
+        <div class="showcase-content">
+          <div class="feature-badge">Built-in Privacy</div>
+          <h3>Secure Browser with Smart Detect</h3>
+          <p>Browse content cleanly. The custom browser integrates seamlessly with the downloader engine, capturing direct links without copying and pasting.</p>
+          <ul class="showcase-list">
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Built-in Ad-Blocker (AdBlock Plus integration)</span>
+              </div>
+            </li>
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Secure Bookmarks with biometric security support</span>
+              </div>
+            </li>
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Automatic cookies and cache clean on exit</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="showcase-graphic">
+          <div style="padding: 20px; background-color: #0b0f19; border-radius: 12px; display: flex; flex-direction: column; gap: var(--space-4);">
+            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom:8px;">
+              <span style="font-weight:700; font-size:0.85rem;">🛡️ Browser Protections</span>
+              <span style="color:#22c55e; font-size:0.75rem; font-weight:700;">Active</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size: 0.8rem;">
+              <span>Ads Blocked:</span>
+              <span style="font-weight:700; color:var(--primary);">1,420 ads & trackers</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size: 0.8rem;">
+              <span>HTTPS Only:</span>
+              <span style="font-weight:700; color:var(--accent);">Forced Encryption</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size: 0.8rem;">
+              <span>Session Mode:</span>
+              <span style="font-weight:700; color:var(--text-muted);">Incognito Default</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 3: Storage & Custom Settings -->
+      <div class="showcase-row">
+        <div class="showcase-content">
+          <div class="feature-badge">Advanced Management</div>
+          <h3>Smart Storage & Connection Settings</h3>
+          <p>Organize space and manage background resources. Set boundaries for download threads, network connections, and security folders.</p>
+          <ul class="showcase-list">
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Wi-Fi Only Toggle: Avoid mobile data caps</span>
+              </div>
+            </li>
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Private Lock Folder: Secure sensitive archives</span>
+              </div>
+            </li>
+            <li class="showcase-list-item">
+              <svg class="showcase-list-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              <div>
+                <span class="showcase-list-text">Storage Analysis: Spot and remove large duplicate files</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="showcase-graphic">
+          <div style="padding: 20px; background-color: #0b0f19; border-radius: 12px; display: flex; flex-direction: column; gap: var(--space-3);">
+            <div style="font-size:0.85rem; font-weight:700; margin-bottom:4px;">⚙️ Advanced Preferences</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.8rem;">
+              <span>Limit download threads (1-16):</span>
+              <span style="font-weight:700; color:var(--primary);">8 Threads</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.8rem;">
+              <span>Download over Wi-Fi only:</span>
+              <span style="color:#22c55e; font-weight:700;">ENABLED</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.8rem;">
+              <span>Biometric app lock:</span>
+              <span style="color:#22c55e; font-weight:700;">ENABLED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container trust-badges-container">
+      <div class="trust-badges">
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">Privacy First</span>
+            <span class="trust-badge-desc">Zero file/browsing uploads</span>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">Secure Auth</span>
+            <span class="trust-badge-desc">Firebase Encryption</span>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">User Controlled Data</span>
+            <span class="trust-badge-desc">Self-service account purge</span>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">No Sale of Personal Data</span>
+            <span class="trust-badge-desc">100% Ads & tracker-free</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./" class="logo footer-logo">
+          <svg class="logo-icon" viewBox="0 0 512 512" width="32" height="32">
+            <path d="M 256 120 C 340 120, 412 180, 412 256 C 412 320, 360 360, 310 390 L 280 340 C 320 320, 352 290, 352 256 C 352 200, 310 170, 256 170 Z" fill="#FF6B00" />
+            <path d="M 256 120 C 172 120, 100 180, 100 256 C 100 310, 130 350, 170 380 L 190 330 C 160 310, 150 285, 150 256 C 150 200, 190 170, 256 170 Z" fill="#FF6B00" opacity="0.85" />
+            <path d="M 226 210 L 286 210 L 286 320 L 340 320 L 256 410 L 172 320 L 226 320 Z" fill="#2563EB" />
+          </svg>
+          <span>Gubbi</span>
+        </a>
+        <p class="footer-desc">Premium Android downloader, web content crawler, and storage helper.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Product</h4>
+        <ul class="footer-links">
+          <li><a href="./features" class="footer-link">Features</a></li>
+          <li><a href="./screenshots" class="footer-link">Screenshots</a></li>
+          <li><a href="./#download" class="footer-link">Download</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Support</h4>
+        <ul class="footer-links">
+          <li><a href="./faq" class="footer-link">FAQ</a></li>
+          <li><a href="./support" class="footer-link">Guides</a></li>
+          <li><a href="./contact" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Compliance</h4>
+        <ul class="footer-links">
+          <li><a href="./privacy-policy" class="footer-link">Privacy Policy</a></li>
+          <li><a href="./terms" class="footer-link">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© 2026 Gubbi Downloader. All rights reserved. Developed by <a href="https://github.com/thehindusthani" style="color:var(--text-color); text-decoration:underline;">thehindusthani</a>.</p>
+      <div class="footer-bottom-links">
+        <a href="./privacy-policy">Privacy</a>
+        <a href="./terms">Terms</a>
+        <a href="./contact">Support Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./script.js"></script>
+</body>
+</html>

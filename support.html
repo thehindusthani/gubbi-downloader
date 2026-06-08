@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Center - Gubbi Downloader - Troubleshooting Guide</title>
+  
+  <!-- SEO Metadata -->
+  <meta name="description" content="Resolve issues with Gubbi Downloader for Android. Access setup guides, connection optimization checklists, storage management help, and bug submission links.">
+  <meta name="keywords" content="video downloader, download manager, file downloader, browser downloader, android downloader, download organizer, offline file manager">
+  <meta name="author" content="thehindusthani">
+  
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thehindusthani.github.io/gubbi-downloader/support">
+  <meta property="og:title" content="Gubbi Downloader Support Hub & Help Desk">
+  <meta property="og:description" content="Learn how to config download threads, troubleshoot network pauses, and reset Secure Private Folder passwords in Gubbi Downloader.">
+  <meta property="og:image" content="https://thehindusthani.github.io/gubbi-downloader/favicon.svg">
+
+  <!-- Favicon & PWA -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./favicon.svg">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#FF6B00">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="./" class="logo" id="header-logo" aria-label="Gubbi Downloader Home">
+        <svg class="logo-icon" viewBox="0 0 512 512" width="32" height="32">
+          <path d="M 256 120 C 340 120, 412 180, 412 256 C 412 320, 360 360, 310 390 L 280 340 C 320 320, 352 290, 352 256 C 352 200, 310 170, 256 170 Z" fill="#FF6B00" />
+          <path d="M 256 120 C 172 120, 100 180, 100 256 C 100 310, 130 350, 170 380 L 190 330 C 160 310, 150 285, 150 256 C 150 200, 190 170, 256 170 Z" fill="#FF6B00" opacity="0.85" />
+          <path d="M 226 210 L 286 210 L 286 320 L 340 320 L 256 410 L 172 320 L 226 320 Z" fill="#2563EB" />
+          <circle cx="280" cy="185" r="10" fill="#FFFFFF" />
+        </svg>
+        <span>Gubbi</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="./" class="nav-link">Home</a></li>
+          <li><a href="./features" class="nav-link">Features</a></li>
+          <li><a href="./screenshots" class="nav-link">Screenshots</a></li>
+          <li><a href="./faq" class="nav-link">FAQ</a></li>
+          <li><a href="./contact" class="nav-link">Contact</a></li>
+          <li><a href="./support" class="nav-link">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme" type="button">
+          <svg class="sun-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
+          </svg>
+          <svg class="moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+          </svg>
+        </button>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu" type="button">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <a href="./#download" class="btn btn-primary">Install Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subpage Hero -->
+  <section class="subpage-hero">
+    <div class="container">
+      <span class="section-tag">Help Desk</span>
+      <h1>Support Portal</h1>
+      <p class="section-desc" style="max-width: 600px; margin: 0 auto;">Access troubleshooting manuals and step-by-step guides to get the most out of your app.</p>
+    </div>
+  </section>
+
+  <!-- Support Guides -->
+  <section class="subpage-content">
+    <div class="container" style="max-width: 900px;">
+      
+      <!-- Manual 1: Speed -->
+      <div class="card support-guide">
+        <h3>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          Optimizing Download Speeds
+        </h3>
+        <p>If you're noticing slow downloads, try these adjustments:</p>
+        <p style="font-weight: 600; margin-top: 8px;">Steps to configure threads:</p>
+        <ol style="margin-left: 20px; color: var(--text-muted); margin-bottom: 12px;">
+          <li>Open Gubbi Downloader and tap on the <strong>Settings</strong> icon.</li>
+          <li>Find the <strong>Download Settings</strong> header.</li>
+          <li>Select <strong>Max Connection Threads</strong> and increase the count (Recommended: 8-12 for standard Wi-Fi).</li>
+          <li>Turn off any active speed limitations in the bandwidth slider.</li>
+        </ol>
+      </div>
+
+      <!-- Manual 2: Browser troubleshooting -->
+      <div class="card support-guide">
+        <h3>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 009 11V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a9 9 0 002.25 5.897M21 3v2a2 2 0 01-2 2h-1a2 2 0 00-2 2v3a2 2 0 01-2 2h-1a2 2 0 00-2 2v3a2 2 0 01-2 2H3"></path></svg>
+          Troubleshooting Browser Sniffing
+        </h3>
+        <p>If the built-in browser does not detect a download link automatically on a web page, you can capture it manually:</p>
+        <ol style="margin-left: 20px; color: var(--text-muted); margin-bottom: 12px;">
+          <li>Long-press on the download link or download button in the web page browser.</li>
+          <li>Select the <strong>Download link via Gubbi</strong> option from the context menu.</li>
+          <li>Alternatively, copy the target URL, go to the active queue screen, click the <strong>+ Plus</strong> icon, and paste the URL manually to begin.</li>
+        </ol>
+      </div>
+
+      <!-- Manual 3: Private Folder Reset -->
+      <div class="card support-guide">
+        <h3>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+          Forgot Private Folder Pattern / PIN?
+        </h3>
+        <p>To preserve maximum security, Gubbi Downloader stores private folder passwords and pattern hashes locally on your device. We do not store password credentials on remote databases.</p>
+        <p style="color: #ef4444; font-weight: 600;">Important notice:</p>
+        <p style="color: var(--text-muted); margin-bottom: 12px;">If you completely forget your secure folder PIN code, we are unable to retrieve your encrypted files. We recommend setting up Android Biometrics (Fingerprint recognition) inside Settings to serve as an alternate security backup option.</p>
+      </div>
+
+      <!-- Manual 4: Account & Data Deletion Portal -->
+      <div class="card support-guide">
+        <h3>
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+          Account & Data Deletion Requests
+        </h3>
+        <p>In compliance with Play Store and Indus Appstore Developer Distribution rules, you can completely purge your authentication profile and device metrics:</p>
+        <ul style="margin-left: 20px; color: var(--text-muted); margin-bottom: 12px;">
+          <li><strong>In-App Self-Service (Instant):</strong> Navigate to <strong>Settings</strong> &gt; <strong>Account</strong> &gt; <strong>Delete Account</strong> to permanently clear your authentication data.</li>
+          <li><strong>Manual Email Request (30 days processing):</strong> Send a deletion request to <a href="mailto:hindusthanigv@gmail.com" style="color:var(--primary); text-decoration:underline;">hindusthanigv@gmail.com</a>. We will manually purge related analytical logs within 30 days and send a confirmation.</li>
+        </ul>
+      </div>
+
+      <!-- Copyright Compliance Disclaimer -->
+      <div class="card support-guide" style="border-left: 4px solid var(--primary); background: rgba(255, 107, 0, 0.03);">
+        <h3 style="color: var(--primary);">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+          Legal & Copyright Compliance Notice
+        </h3>
+        <p style="font-size: var(--text-sm); line-height: 1.6; color: var(--text-muted);">
+          Gubbi Downloader is an independent browser utility. Please observe our legal policy when retrieving media:
+        </p>
+        <ul style="margin-left: 20px; color: var(--text-muted); font-size: var(--text-sm); line-height: 1.6; margin-bottom: 0;">
+          <li>Users are solely responsible for ensuring they have the necessary legal rights and permissions to access, download, store, and use any content obtained through the application.</li>
+          <li>Gubbi Downloader does not encourage copyright infringement, does not host any media, and does not verify ownership rights for downloaded content.</li>
+          <li>Gubbi Downloader is not affiliated with, endorsed by, authorized by, or sponsored by any third-party content platform, social network, or website.</li>
+        </ul>
+      </div>
+
+      <!-- Submit a bug report -->
+      <div class="card" style="text-align: center; margin-top: var(--space-8); padding: var(--space-8);">
+        <h3 style="margin-bottom: var(--space-2);">Need Additional Help?</h3>
+        <p style="color: var(--text-muted); margin-bottom: var(--space-4); max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+          Our developer support team is available to assist with connection configurations, data deletion requests, or diagnostics.
+        </p>
+        <div style="margin-bottom: var(--space-6); color: var(--text-muted); font-size: var(--text-sm); line-height: 1.6;">
+          <strong>Email Support:</strong> <a href="mailto:hindusthanigv@gmail.com" style="color: var(--primary); text-decoration: underline;">hindusthanigv@gmail.com</a> | 
+          <strong>Phone Helpline:</strong> <a href="tel:+918431611968" style="color: var(--primary); text-decoration: underline;">+91 8431611968</a><br>
+          <strong>SLA Expectation:</strong> Inquiries are processed and replied to within 24-48 hours.
+        </div>
+        <div style="display:flex; justify-content:center; gap:var(--space-4); flex-wrap:wrap;">
+          <a href="./contact" class="btn btn-primary">Open Contact Form</a>
+          <a href="mailto:hindusthanigv@gmail.com" class="btn btn-secondary">Email Developer Directly</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container trust-badges-container">
+      <div class="trust-badges">
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">Privacy First</span>
+            <span class="trust-badge-desc">Zero file/browsing uploads</span>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">Secure Auth</span>
+            <span class="trust-badge-desc">Firebase Encryption</span>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">User Controlled Data</span>
+            <span class="trust-badge-desc">Self-service account purge</span>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <div class="trust-badge-content">
+            <span class="trust-badge-title">No Sale of Personal Data</span>
+            <span class="trust-badge-desc">100% Ads & tracker-free</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./" class="logo footer-logo">
+          <svg class="logo-icon" viewBox="0 0 512 512" width="32" height="32">
+            <path d="M 256 120 C 340 120, 412 180, 412 256 C 412 320, 360 360, 310 390 L 280 340 C 320 320, 352 290, 352 256 C 352 200, 310 170, 256 170 Z" fill="#FF6B00" />
+            <path d="M 256 120 C 172 120, 100 180, 100 256 C 100 310, 130 350, 170 380 L 190 330 C 160 310, 150 285, 150 256 C 150 200, 190 170, 256 170 Z" fill="#FF6B00" opacity="0.85" />
+            <path d="M 226 210 L 286 210 L 286 320 L 340 320 L 256 410 L 172 320 L 226 320 Z" fill="#2563EB" />
+          </svg>
+          <span>Gubbi</span>
+        </a>
+        <p class="footer-desc">Premium Android downloader, web content crawler, and storage helper.</p>
+      </div>
+      <div>
+        <h4 class="footer-title">Product</h4>
+        <ul class="footer-links">
+          <li><a href="./features" class="footer-link">Features</a></li>
+          <li><a href="./screenshots" class="footer-link">Screenshots</a></li>
+          <li><a href="./#download" class="footer-link">Download</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Support</h4>
+        <ul class="footer-links">
+          <li><a href="./faq" class="footer-link">FAQ</a></li>
+          <li><a href="./support" class="footer-link">Guides</a></li>
+          <li><a href="./contact" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Compliance</h4>
+        <ul class="footer-links">
+          <li><a href="./privacy-policy" class="footer-link">Privacy Policy</a></li>
+          <li><a href="./terms" class="footer-link">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© 2026 Gubbi Downloader. All rights reserved. Developed by <a href="https://github.com/thehindusthani" style="color:var(--text-color); text-decoration:underline;">thehindusthani</a>.</p>
+      <div class="footer-bottom-links">
+        <a href="./privacy-policy">Privacy</a>
+        <a href="./terms">Terms</a>
+        <a href="./contact">Support Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./script.js"></script>
+</body>
+</html>

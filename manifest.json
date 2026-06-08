@@ -1,0 +1,18 @@
+{
+  "name": "Gubbi Downloader",
+  "short_name": "Gubbi",
+  "description": "Premium Android download manager and built-in private browser.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#FF6B00",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}
